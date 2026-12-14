@@ -2,20 +2,12 @@
 <html>
     <head lang="en">
         <title>NGN Currency Converter</title>
-        <script>
-            document.addEventListener('DOMContentLoaded', function () {
-                document.querySelector('form').onsubmit = function () {
-                    fetch ('https://api.frankfurter.dev/v2/rates?base=ngn&quotes=usd')
-                    .then (request => request.json())
-                    .then (data => console.log(data))
-                }
-            });
-        </script>
+        <script src="script.js"></script>
     </head>
     <body>
         <h1>Currency Converter</h1>
         <form>
-            <input type="text" id="currency">
+            <input type="text" id="currency" placeholder="currency code">
             <input type="submit">
         </form>
     </body>
