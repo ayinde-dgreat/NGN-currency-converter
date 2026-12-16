@@ -5,9 +5,11 @@ document.addEventListener('DOMContentLoaded', function () {
         .then (request => request.json())
         .then (data => {console.log(data)
             let rate = data[0].rate
-            document.querySelector('body').innerHTML = `1 NGN equals ${rate} ${currency.toUpperCase()}`
+            document.querySelector('h1').innerHTML = `1 NGN equals ${rate} ${currency.toUpperCase()}`
 
-        });
+        })
+
+        .catch (error => console.log('Error: ', error))
         return false;
-    }
+    };
 });
